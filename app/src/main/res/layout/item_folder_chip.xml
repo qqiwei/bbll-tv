@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 收藏夹切换按钮：和导航栏/播放页菜单共用同一套 Widget.BbllLite.Button 样式 -->
+<Button xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Widget.BbllLite.Button"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="8dp" />

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BBLL TV</string>
+
+    <string name="login_title">扫码登录 B 站</string>
+    <string name="login_requesting">正在申请二维码…</string>
+    <string name="login_scan">请用手机 B 站 App 扫描二维码</string>
+    <string name="login_confirm">已扫描，请在手机上确认登录</string>
+    <string name="login_ok">登录成功</string>
+    <string name="login_expired">二维码已过期，请刷新</string>
+    <string name="login_retry">刷新二维码</string>
+    <string name="logout">退出登录</string>
+    <string name="nav_favorites">收藏</string>
+    <string name="nav_history">历史</string>
+    <string name="nav_lan">局域网</string>
+    <string name="nav_bangumi">番剧·影视</string>
+    <string name="nav_user">我的</string>
+    <string name="login_action">登录</string>
+    <string name="login_expired_hint">登录已失效，按右上角「登录」重新扫码</string>
+
+    <string name="lan_title">局域网</string>
+    <string name="lan_rescan">重新扫描</string>
+    <string name="lan_searching">正在搜索局域网里的视频服务…</string>
+    <string name="lan_not_found">没有发现视频服务</string>
+    <string name="lan_howto">在 Mac 上运行：\ndyt serve ~/Movies/YouTube\n\n电视和 Mac 要连同一个 WiFi，\n并让这条命令保持运行。</string>
+    <string name="lan_servers">发现 %1$d 个视频服务</string>
+    <string name="lan_connecting">正在连接 %1$s</string>
+    <string name="lan_connect_failed">连接失败：%1$s</string>
+    <string name="lan_video_count">%1$d 个视频</string>
+    <string name="lan_library">%1$d 个合集 · %2$d 个视频</string>
+    <string name="lan_empty">这个目录里没有视频文件</string>
+    <string name="lan_play_failed">播放失败（%1$s）</string>
+    <string name="logout_confirm">退出后需要重新扫码登录</string>
+
+    <string name="relay_title">音频转发（蓝牙耳机）</string>
+    <string name="relay_on">音频转发：开（%1$s · 延迟 %2$dms）</string>
+    <string name="relay_off">音频转发：关</string>
+    <string name="relay_enable">开启音频转发（搜索接收端）…</string>
+    <string name="relay_disable">关闭音频转发</string>
+    <string name="relay_search">重新搜索接收端…</string>
+    <string name="relay_trim">音画微调：%1$d ms</string>
+    <string name="relay_searching">正在搜索局域网里的接收端…</string>
+    <string name="relay_hint">在 Mac 上运行 tv-audio（tv-toolkit）后，让电视和 Mac 连同一个 WiFi。</string>
+    <string name="relay_none">没找到接收端。请确认 Mac 上已运行 tv-audio，且和电视在同一个 WiFi。</string>
+    <string name="relay_picked">已选择：%1$s（播放时生效）</string>
+    <string name="relay_off_toast">已关闭音频转发</string>
+    <string name="relay_list_title">选择接收端</string>
+    <string name="panel_quality">清晰度</string>
+    <string name="panel_episodes">选集</string>
+    <string name="panel_subtitle">字幕</string>
+    <string name="panel_videos">合集</string>
+    <string name="panel_parts">分P</string>
+    <string name="loading">加载中…</string>
+    <string name="empty_fav">这个收藏夹是空的</string>
+    <string name="empty_history">还没有观看记录</string>
+</resources>
